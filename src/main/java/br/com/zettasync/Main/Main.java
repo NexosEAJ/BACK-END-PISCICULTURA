@@ -1,4 +1,4 @@
-package br.ufrn.eaj.Main;
+package br.com.zettasync.Main;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

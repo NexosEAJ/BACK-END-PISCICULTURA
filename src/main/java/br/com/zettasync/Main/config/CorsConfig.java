@@ -1,4 +1,4 @@
-package br.ufrn.eaj.Main.config;
+package br.com.zettasync.Main.config;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;

@@ -1,54 +1,16 @@
-
 HELP.md
+
+### Build ###
 target/
-.mvn/wrapper/maven-wrapper.jar
+build/
 !**/src/main/**/target/
 !**/src/test/**/target/
-
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
-### VS Code ###
-.vscode/
-
-#Dados supabase
-/src/main/resources/application.properties
-
-# Compiled class file
+### Arquivos compilados e pacotes ###
 *.class
-
-# Log file
 *.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
 *.jar
 *.war
 *.nar
@@ -56,27 +18,37 @@ build/
 *.zip
 *.tar.gz
 *.rar
-
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
-replay_pid*
-
-# Maven / Build
-target/
 !.mvn/wrapper/maven-wrapper.jar
 
-# IDEs (IntelliJ IDEA, VS Code, Eclipse)
+### IDEs ###
 .idea/
+*.iws
 *.iml
+*.ipr
 .vscode/
-.settings/
-.project
+.apt_generated
 .classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
 
-# Configurações locais e senhas do PostgreSQL
+### Configurações locais e credenciais ###
 src/main/resources/application.properties
+.env
 
-# Sistema Operacional
+### Sistema operacional ###
 .DS_Store
 Thumbs.db
->>>>>>> f033ad629da5a0be84bff541871b71343d4d999d
+
+### Outros ###
+*.ctxt
+.mtj.tmp/
+hs_err_pid*
+replay_pid*
