@@ -1,0 +1,15 @@
+CONCEITOS IMPORTANTES:
+
+O DTO serve para "embalar" os dados que queremos enviar ou receber, mostrando só as informações necessárias. Isso ajuda a não mandar dados sensíveis (como senhas), mas a segurança também depende de outras partes do sistema.
+
+O JPA ajuda a relacionar as classes Java com as tabelas do banco PostgreSQL. Já o JpaRepository oferece funções básicas para salvar e buscar dados (como save e findAll), sem precisarmos escrever SQL para cada operação.
+
+Quando as partes da API forem implementadas, o fluxo para o Angular pedir uma informação será assim:
+
+O Angular envia um pedido (por exemplo, um GET), e o @RestController recebe esse pedido.
+O @RestController chama o @Service, onde ficam as regras do sistema. O @Service usa o JpaRepository para buscar os dados no banco.
+Os dados encontrados são organizados no formato do DTO.
+A biblioteca Jackson, que vem com o Spring Boot, transforma o DTO em JSON.
+O @RestController envia o JSON de volta para o Angular.
+
+O Angular recebe o JSON para usar na tela. A resposta não apaga os dados: o que foi salvo continua no PostgreSQL.

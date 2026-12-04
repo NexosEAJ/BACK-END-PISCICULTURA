@@ -9,14 +9,14 @@ import java.util.List;
  * Nunca é apagado: desativar (ativo = false) preserva o histórico (RF-01).
  */
 @Entity
-@Table(name = "aquario_tanque")
+@Table(name = "aquario_tanque")//diz o nome da tabela no banco de dados
 public class AquarioTanque {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @GeneratedValue(strategy = GenerationType.IDENTITY)//marca o id como auto incremental
     private Long id;
 
-    @Column(name = "nome_recipiente", nullable = false, length = 150)
+    @Column(name = "nome_recipiente", nullable = false, length = 150)//marca que é uma coluna da tabela
     private String nomeRecipiente;
 
     /** Ex.: "Salão Principal (Aquários)", "Quarentenário"... (string, conforme contrato JSON). */
